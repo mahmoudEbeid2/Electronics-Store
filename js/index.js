@@ -141,7 +141,7 @@ window.onload = async function () {
 
 // Function to navigate to product details page
 function prodectDetails(id) {
-  window.open("../pages/productDetails.html", "_self");
+  window.open("../pages/productdetails.html", "_self");
   localStorage.setItem("id", id);
 }
 

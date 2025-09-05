@@ -145,7 +145,7 @@ window.onload = async function () {
 };
 
 function prodectDetails(id) {
-  window.location = "productDetails.html";
+  window.location = "productdetails.html";
   localStorage.setItem("id", id);
 }
 function addToCard(id) {
